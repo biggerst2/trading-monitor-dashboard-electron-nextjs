@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+dist/
+dist-electron/
+.env*
+*.log
+__pycache__/
+*.exe
+mock/sniper_control.json

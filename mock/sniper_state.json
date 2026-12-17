@@ -1,0 +1,15 @@
+{
+  "status": "running",
+  "enabled": true,
+  "daily_pnl": 0.0,
+  "total_pnl": 0.0,
+  "signals": 2,
+  "orders": 0,
+  "paper_wins": 1,
+  "paper_losses": 1,
+  "last_time": "2026-01-01T10:15:00Z",
+  "last_ev": 0.0,
+  "last_z": 0.0,
+  "last_bar_time": "2026-01-01T10:15:00Z",
+  "last_price": 1.1
+}
